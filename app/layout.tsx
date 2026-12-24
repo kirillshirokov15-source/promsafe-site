@@ -54,7 +54,7 @@ const websiteSchema={
 export default function RootLayout({children}:{children:React.ReactNode}){
  return <html lang="ru"><body><a className="skipLink" href="#main-content">К основному содержимому</a>
    <StructuredData data={[organizationSchema,websiteSchema]}/>
-   {!isProduction&&<div className="stagingBanner" role="status">Тестовая версия PromSafe · форма обратной связи может быть недоступна</div>}
+   {!isProduction&&<div className="stagingBanner" role="status">Если форма обратной связи недоступна, свяжитесь с нами по телефону.</div>}
    <Header/>{children}<Footer/>
  </body></html>
 }
